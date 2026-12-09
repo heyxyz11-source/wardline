@@ -1,0 +1,4 @@
+# secrets / local state
+*.pass
+gno-home/
+*.gen.go
